@@ -1,0 +1,61 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/help/index",
+    "pages/recordList/index", 
+    "pages/messageList/index",
+    "pages/collectList/index",   
+    "pages/personal/index",
+    "pages/statistics/index",
+    "pages/feedback/index",
+    "pages/scoreList/index",
+    "pages/regionList/index",
+    "pages/rankList/index",
+    "pages/certList/index",
+    "pages/matchList/index",
+    "pages/applyList/index",  
+    "pages/content/index",
+    "pages/contentList/index",   
+    "pages/wxPay/index",
+    "pages/wxPhone/login",
+    "pages/wxLogin/login", 
+    "pages/form/index",
+    "pages/cert/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#8ed145",
+    "navigationBarTitleText": "Weixin",
+    "navigationBarTextStyle": "black"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "tabBar": {
+    "list": [{
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "/img2/首页 (3).png",
+        "selectedIconPath": "/img2/首页 (2).png"
+      },
+      {
+        "pagePath": "pages/contentList/index",
+        "text": "赛事",
+        "iconPath": "/img2/台球 (10).png",
+        "selectedIconPath": "/img2/台球-copy (3).png"
+      },
+      {
+        "pagePath": "pages/applyList/index",
+        "text": "报名",
+        "iconPath": "/img2/报名.png",
+        "selectedIconPath": "/img2/报名 (1).png"
+      },
+      {
+        "pagePath": "pages/form/index",
+        "text": "我的",
+        "iconPath": "/img2/我的(1).png",
+        "selectedIconPath": "/img2/我的.png"
+      }
+    ]
+  }
+}
